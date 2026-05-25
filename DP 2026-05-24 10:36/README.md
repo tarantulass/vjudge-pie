@@ -10,7 +10,7 @@ Welcome to my contest graveyard! This repository contains my solutions for Conte
 | **B** | Clever turtle | ✅ Solved | 100/100 | Math is just magic with numbers |
 | **C** | Max sum | Almost Done | 95/100 | "Easy tabulation and done" 😎 |
 | **D** | Turtle | ✅ Solved | 100/100 | Memory limit? I don't know her. |
-| **E** | Turtle restoring | ✅ Solved | Retracing the path of min damage |
+| **E** | Turtle restoring | ✅ Solved | 100/100 | Retracing the path of min damage |
 | **F** | The Route | ❌ Memory limit (I am limitless) | 87/100 | We don't talk about Problem F. |
 
 ---
