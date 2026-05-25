@@ -6,12 +6,12 @@ Welcome to my contest graveyard! This repository contains my solutions for Conte
 
 | Problem | Title | Status | Score | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| **A** | Two Digits | ✅ Solved | 95/100 | Recursion go brrr |
-| **B** | Max Sum | ✅ Solved | 87/100 | Solid performance |
-| **C** | Turtle Power | ✅ Done | 100/100 | "Easy tabulation and done" 😎 |
-| **D** | The Route | ✅ Solved | 100/100 | Memory limit? I don't know her. |
-| **E** | Clever Turtle | ✅ Solved | 100/100 | Math is just magic with numbers |
-| **F** | The Final Boss | ❌ Unsolved | 0/100 | We don't talk about Problem F. |
+| **A** | Two Digits | ✅ Solved | 100/100 | Recursion go brrr |
+| **B** | Clever turtle | ✅ Solved | 100/100 | Math is just magic with numbers |
+| **C** | Max sum | Almost Done | 95/100 | "Easy tabulation and done" 😎 |
+| **D** | Turtle | ✅ Solved | 100/100 | Memory limit? I don't know her. |
+| **E** | Turtle restoring | ✅ Solved | Retracing the path of min damage |
+| **F** | The Route | ❌ Memory limit (I am limitless) | 87/100 | We don't talk about Problem F. |
 
 ---
 
@@ -32,17 +32,16 @@ One `dp` table later, and we were cooking.
 ### Problem F: The Wall
 Problem F was... something. Let's just say it's still in the "research and development" phase (forever).
 
-**Me during the last 10 minutes of the contest looking at Problem F:**
 ![This is fine](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHJtZjZ6ZzZ6ZzZ6ZzZ6ZzZ6ZzZ6ZzZ6ZzZ6ZzZ6ZzZ6JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/QMHoU66NwMp2/giphy.gif)
 
 ---
 
 ## 🛠️ Files in this Repo
 - `2digits.py`: Problem A solution (The DP struggle).
-- `maxsum.py`: Problem B solution.
+- `cleverturtle.py`: Problem B solution.
 - `turtle_table.py`: The triumphant Problem C tabulation.
 - `route.py`: Finding the path without blowing up the memory.
-- `cleverturtle.py`: Combinatorics for the win.
+- `turtle_table_tracing.py`: tracing the min damage path.
 
 ---
-*Made with ❤️ and high blood pressure.*
+*Made with ❤️ and high testosterone.*
