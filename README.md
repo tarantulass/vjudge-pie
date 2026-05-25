@@ -14,7 +14,7 @@ This repository contains my solutions and notes for various Dynamic Programming 
 
 ## 🛠️ Languages Used
 
-* *(Add your programming languages here, e.g., Python / C++ / Java)*
+Python , C++ 
 
 ## 📂 Repository Structure
 
